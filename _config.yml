@@ -1,0 +1,6 @@
+title: HDR HW2 – Comparing Deghosting Methods
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  smart_quotes: ["apos", "apos", "quot", "quot"]
